@@ -67,4 +67,4 @@ Compared campaign performance using cost-efficiency metrics.
 Identified patterns and trends in marketing performance.
 
 Dashboard Preview
-![Marketing Performance Dashboard](dashboard.png)
+![Marketing Performance Dashboard](<Marketing Performance Tableau.png>)
